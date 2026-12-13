@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--price:metadata-->
+  <title>Loom — дизайн и разработка сайтов от 10 000 ₽</title>
+  <meta name="description" content="Loom — студия веб-разработки. Создаём сайты от 10 000 ₽. Посмотрите работы, узнайте цены и обсудите проект.">
+  <meta property="og:description" content="Дизайн и разработка сайтов от 10 000 ₽. Портфолио, услуги и связь напрямую.">
+  <!--/price:metadata-->
+  <meta name="theme-color" content="#0e1018">
+  <meta property="og:type" content="website">
+  <!--site:share_title--><meta property="og:title" content="Loom — сайты, которые работают на вас"><!--/site:share_title-->
+  <link rel="icon" href="assets/loom-mark.svg?v=letter-l" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true">
+    <defs>
+      <path id="folder-back-shape" d="M27 28h42c6 0 10 2 14 6l9 10h76c9 0 16 7 16 16v50c0 9-7 16-16 16H27c-9 0-16-7-16-16V44c0-9 7-16 16-16Z"/>
+      <path id="folder-front-shape" d="M20 62h159c8 0 14 7 12 15l-7 36c-2 8-8 13-16 13H34c-8 0-14-4-16-12L8 78c-2-8 4-16 12-16Z"/>
+      <linearGradient id="folder-back-finish" x2=".7" y2="1">
+        <stop stop-color="#fff" stop-opacity=".32"/>
+        <stop offset="1" stop-color="#060c1c" stop-opacity=".38"/>
+      </linearGradient>
+      <linearGradient id="folder-front-finish" x2=".75" y2="1">
+        <stop stop-color="#fff" stop-opacity=".53"/>
+        <stop offset=".32" stop-color="#fff" stop-opacity=".14"/>
+        <stop offset="1" stop-color="#0a1020" stop-opacity=".46"/>
+      </linearGradient>
+    </defs>
+    <symbol id="icon-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M3 10h18"/></symbol>
+    <symbol id="folder-back" viewBox="0 0 200 136">
+      <use href="#folder-back-shape" fill="currentColor"/>
+      <use href="#folder-back-shape" fill="url(#folder-back-finish)" stroke="#fff" stroke-opacity=".31" stroke-width="1.4"/>
+    </symbol>
+    <symbol id="folder-front" viewBox="0 0 200 136">
+      <use href="#folder-front-shape" fill="currentColor"/>
+      <use href="#folder-front-shape" fill="url(#folder-front-finish)" stroke="#fff" stroke-opacity=".32" stroke-width="1.4"/>
+      <path d="M22 66h154" fill="none" stroke="#fff" stroke-opacity=".42" stroke-linecap="round"/>
+      <path d="M148 99h19m-19 6h12" fill="none" stroke="#fff" stroke-opacity=".34" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M9 6v12m6-12v12"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="m9 5 10 7-10 7Z"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c1.1 7.5 4.5 10.9 12 12-7.5 1.1-10.9 4.5-12 12C10.9 16.5 7.5 13.1 0 12 7.5 10.9 10.9 7.5 12 0Z"/></symbol>
+    <symbol id="icon-design" viewBox="0 0 32 32"><path d="M16 4c1.4 6.6 5.4 10.6 12 12-6.6 1.4-10.6 5.4-12 12-1.4-6.6-5.4-10.6-12-12C10.6 14.6 14.6 10.6 16 4Z"/><path d="M16 13v6m-3-3h6M5 8V5h3m16 0h3v3m0 16v3h-3M8 27H5v-3"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 32 32"><path d="m10 9-7 7 7 7m12-14 7 7-7 7M19 6l-6 20"/></symbol>
+    <symbol id="icon-launch" viewBox="0 0 32 32"><path d="M9 23h14m-7 0v5m-5 0h10M4 19h24M12 13l4-4 4 4m-4-4v10"/><rect x="4" y="4" width="24" height="19" rx="3"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.6h.01" stroke-width="2.7"/></symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path d="M3.2 20.8 4.4 17a9.2 9.2 0 1 1 3.2 3.1l-4.4.7Z"/><path d="M8.1 8.7c.4-.8.9-1 1.4-.6l1.1 1.7c.2.4 0 .7-.6 1.3a6.8 6.8 0 0 0 2.9 2.9c.6-.6 1-1 1.3-.8l1.9 1c.5.3.3.8-.2 1.5-1.5 1.5-4.2.1-6-1.8-1.8-1.8-2.7-3.6-1.8-5.2Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-telegram" viewBox="0 0 24 24"><path d="m21 4-5.5 16-5-6-7.5-3L21 4ZM10.5 14 21 4"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Loom — на главную">Loom</a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" hidden>
+        <svg class="icon menu-glyph" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="icon close-glyph" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <!--site:work_nav--><a href="#work">Проекты</a><!--/site:work_nav-->
+        <a href="#services">Услуги</a>
+        <a href="#pricing">Цены</a>
+        <a class="nav-contact" href="#contact">Контакты <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button--outline header-cta" href="#contact">Обсудить проект <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+        <a class="admin-entry" href="admin" aria-label="Админ-панель Loom" title="Админ-панель Loom"><span aria-hidden="true">🚀</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker"><span class="status-dot"></span> Студия веб-разработки</p>
+          <h1 id="hero-title">
+            <!--site:headline-->
+            <span>Сайты, которые</span>
+            <span class="hero-line">работают <strong class="hero-accent">на вас.</strong></span>
+            <!--/site:headline-->
+          </h1>
+          <!--site:hero_description--><p class="hero-description">Разрабатываем сайты для бизнеса — от структуры и дизайна до запуска.</p><!--/site:hero_description-->
+          <div class="hero-actions">
+            <a class="button button--primary" href="#pricing">Смотреть цены <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"/></svg></a>
+            <!--site:work_action--><a class="button button--outline" href="#work">Смотреть работы <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a><!--/site:work_action-->
+          </div>
+          <p class="hero-price"><!--price:hero-->Сайт от <strong>10 000 ₽</strong><!--/price:hero--></p>
+        </div>
+        <div class="hero-visual" data-motion>
+          <div class="visual-scan" aria-hidden="true"></div>
+          <svg class="visual-arrows" viewBox="0 0 650 535" aria-hidden="true">
+            <defs>
+              <linearGradient id="arrow-light" x2="0" y2="1">
+                <stop stop-color="#deebff" stop-opacity=".18"/>
+                <stop offset="1" stop-color="#deebff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path fill="url(#arrow-light)" d="M228 104 320 206H272V480h-88V206h-48Z"/>
+            <path fill="url(#arrow-light)" d="M465 23 589 163h-62v344H403V163h-62Z"/>
+            <path fill="url(#arrow-light)" d="M598 183 650 245h-25v173h-54V245h-25Z"/>
+          </svg>
+          <div class="hero-form" aria-hidden="true">
+            <div class="visual-laptop">
+              <div class="laptop-display"><img src="assets/work/chocodips.webp" alt="" width="1280" height="760" fetchpriority="high"></div>
+              <div class="laptop-base"></div>
+            </div>
+            <div class="visual-phone"><img src="assets/work/magram-mobile.webp" alt="" width="390" height="780" decoding="async"></div>
+          </div>
+          <span class="visual-label" aria-hidden="true"><span class="status-dot"></span> Проекты Loom на разных экранах</span>
+          <button class="motion-toggle" type="button" aria-label="Пауза анимации" aria-pressed="false" title="Пауза анимации" hidden>
+            <svg class="icon pause-glyph" aria-hidden="true"><use href="#icon-pause"/></svg>
+            <svg class="icon play-glyph" aria-hidden="true"><use href="#icon-play"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="wrap skill-strip">
+        <ul class="skill-items" role="list" aria-label="Возможности Loom">
+          <li><svg class="icon" aria-hidden="true"><use href="#icon-design"/></svg> Дизайн</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#icon-code"/></svg> Разработка</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg> Адаптация</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#icon-launch"/></svg> Запуск</li>
+        </ul>
+      </div>
+    </section>
+
+    <!--site:portfolio-->
+    <section class="section wrap" id="work" aria-labelledby="work-title">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow section-kicker"><span>01</span> / Портфолио</p>
+          <h2 id="work-title">Избранные проекты<span>.</span></h2>
+        </div>
+        <p>В каждой папке — скриншоты от первого экрана до последних разделов и отдельный снимок мобильной версии.</p>
+      </div>
+
+      <div class="projects-window" data-reveal>
+        <div class="projects-bar"><span><svg class="icon" aria-hidden="true"><use href="#icon-folder"/></svg> Папки проектов</span><span><!--folder-count-->4 папки</span></div>
+        <div class="projects-grid">
+          <!--folder:cafe-->
+          <a class="project-folder project-folder--cafe" href="#album-cafe" aria-labelledby="chocodips-title" aria-describedby="chocodips-type">
+            <span class="folder-index" aria-hidden="true"><!--folder-index-->01</span>
+            <span class="folder-art" aria-hidden="true">
+              <svg class="folder-back"><use href="#folder-back"/></svg>
+              <span class="folder-sheet"></span>
+              <span class="folder-photo"><img src="assets/work/chocodips.webp" alt="" width="1280" height="760" loading="lazy" decoding="async"></span>
+              <svg class="folder-front"><use href="#folder-front"/></svg>
+            </span>
+            <span class="folder-title" id="chocodips-title">Chocodips</span>
+            <span class="folder-type" id="chocodips-type">Корпоративный сайт</span>
+            <span class="folder-open" aria-hidden="true"><svg class="icon"><use href="#icon-arrow-right"/></svg></span>
+          </a>
+          <!--/folder:cafe-->
+          <!--folder:impuls-->
+          <a class="project-folder project-folder--sports" href="#album-impuls" aria-labelledby="impuls-title" aria-describedby="impuls-type">
+            <span class="folder-index" aria-hidden="true"><!--folder-index-->02</span>
+            <span class="folder-art" aria-hidden="true">
+              <svg class="folder-back"><use href="#folder-back"/></svg>
+              <span class="folder-sheet"></span>
+              <span class="folder-photo"><img src="assets/work/impuls.webp" alt="" width="1280" height="760" loading="lazy" decoding="async"></span>
+              <svg class="folder-front"><use href="#folder-front"/></svg>
+            </span>
+            <span class="folder-title" id="impuls-title">IMPULS</span>
+            <span class="folder-type" id="impuls-type">Лендинг</span>
+            <span class="folder-open" aria-hidden="true"><svg class="icon"><use href="#icon-arrow-right"/></svg></span>
+          </a>
+          <!--/folder:impuls-->
+          <!--folder:auto-->
+          <a class="project-folder project-folder--auto" href="#album-auto" aria-labelledby="magram-title" aria-describedby="magram-type">
+            <span class="folder-index" aria-hidden="true"><!--folder-index-->03</span>
+            <span class="folder-art" aria-hidden="true">
+              <svg class="folder-back"><use href="#folder-back"/></svg>
+              <span class="folder-sheet"></span>
+              <span class="folder-photo"><img src="assets/work/magram-autorus.webp" alt="" width="1280" height="760" loading="lazy" decoding="async"></span>
+              <svg class="folder-front"><use href="#folder-front"/></svg>
+            </span>
+            <span class="folder-title" id="magram-title">MagramAutoRus</span>
+            <span class="folder-type" id="magram-type">Корпоративный сайт</span>
+            <span class="folder-open" aria-hidden="true"><svg class="icon"><use href="#icon-arrow-right"/></svg></span>
+          </a>
+          <!--/folder:auto-->
+          <!--folder:muharram-->
+          <a class="project-folder project-folder--editorial" href="#album-muharram" aria-labelledby="muharram-title" aria-describedby="muharram-type">
+            <span class="folder-index" aria-hidden="true"><!--folder-index-->04</span>
+            <span class="folder-art" aria-hidden="true">
+              <svg class="folder-back"><use href="#folder-back"/></svg>
+              <span class="folder-sheet"></span>
+              <span class="folder-photo"><img src="assets/work/muharram.webp" alt="" width="1280" height="760" loading="lazy" decoding="async"></span>
+              <svg class="folder-front"><use href="#folder-front"/></svg>
+            </span>
+            <span class="folder-title" id="muharram-title">Muharram.islm</span>
+            <span class="folder-type" id="muharram-type">Контентный сайт</span>
+            <span class="folder-open" aria-hidden="true"><svg class="icon"><use href="#icon-arrow-right"/></svg></span>
+          </a>
+          <!--/folder:muharram-->
+        </div>
+      </div>
+      <p class="portfolio-note">+данный сайт</p>
+
+      <!--album:cafe-->
+      <section class="project-album" id="album-cafe" aria-labelledby="album-cafe-title" tabindex="-1">
+        <div class="album-heading"><h3 id="album-cafe-title">Chocodips</h3><a class="button button--outline" href="#work">К папкам</a></div>
+        <p class="album-summary">Сайт кофейни и шоколатерии в Нальчике: меню с фотографиями и ценами, адрес и маршрут.</p>
+        <div class="album-shots">
+          <figure><img src="assets/work/chocodips.webp" alt="Главный экран Chocodips с фотографией десертов" width="1280" height="760" loading="lazy"><figcaption>Главная</figcaption></figure>
+          <figure><img src="assets/work/chocodips-menu.webp" alt="Меню Chocodips с фотографиями десертов и завтраков" width="1280" height="760" loading="lazy"><figcaption>Меню</figcaption></figure>
+          <figure><img src="assets/work/chocodips-about.webp" alt="Раздел о кофейне Chocodips с фотографией интерьера" width="1280" height="760" loading="lazy"><figcaption>О кофейне</figcaption></figure>
+          <figure><img src="assets/work/chocodips-contacts.webp" alt="Контакты Chocodips: адрес, часы работы и кнопка построения маршрута" width="1280" height="760" loading="lazy"><figcaption>Контакты</figcaption></figure>
+          <figure><img src="assets/work/chocodips-entrance.webp" alt="Фотография входа в кофейню и подвал сайта Chocodips" width="1280" height="760" loading="lazy"><figcaption>Фасад и подвал</figcaption></figure>
+          <figure><img src="assets/work/chocodips-mobile.webp" alt="Главная страница Chocodips на телефоне" width="390" height="780" loading="lazy"><figcaption>На телефоне</figcaption></figure>
+        </div>
+      </section>
+      <!--/album:cafe-->
+      <!--album:impuls-->
+      <section class="project-album" id="album-impuls" aria-labelledby="album-impuls-title" tabindex="-1">
+        <div class="album-heading"><h3 id="album-impuls-title">IMPULS</h3><a class="button button--outline" href="#work">К папкам</a></div>
+        <p class="album-summary">Лендинг клуба спортивной гимнастики с программами занятий, фотографиями и формой записи.</p>
+        <div class="album-shots">
+          <figure><img src="assets/work/impuls.webp" alt="Главный экран IMPULS с фотографиями гимнастов" width="1280" height="760" loading="lazy"><figcaption>Главная</figcaption></figure>
+          <figure><img src="assets/work/impuls-about.webp" alt="Раздел о клубе IMPULS и его подходе к занятиям" width="1280" height="760" loading="lazy"><figcaption>О клубе</figcaption></figure>
+          <figure><img src="assets/work/impuls-gymnastics.webp" alt="Программы спортивной гимнастики на сайте IMPULS" width="1280" height="760" loading="lazy"><figcaption>Программы</figcaption></figure>
+          <figure><img src="assets/work/impuls-coach.webp" alt="Раздел о тренере Б. Элизе на сайте IMPULS" width="1280" height="760" loading="lazy"><figcaption>Тренер</figcaption></figure>
+          <figure><img src="assets/work/impuls-steps.webp" alt="Три шага до первого занятия в клубе IMPULS" width="1280" height="760" loading="lazy"><figcaption>Как начать</figcaption></figure>
+          <figure><img src="assets/work/impuls-faq.webp" alt="Вопросы и ответы для родителей на сайте IMPULS" width="1280" height="760" loading="lazy"><figcaption>Вопросы</figcaption></figure>
+          <figure><img src="assets/work/impuls-signup.webp" alt="Форма записи на первое занятие в IMPULS" width="1280" height="760" loading="lazy"><figcaption>Запись</figcaption></figure>
+          <figure><img src="assets/work/impuls-footer.webp" alt="Заключительный блок и подвал сайта IMPULS с контактами тренера" width="1280" height="760" loading="lazy"><figcaption>Контакты и подвал</figcaption></figure>
+          <figure><img src="assets/work/impuls-mobile.webp" alt="Главная страница IMPULS на телефоне" width="390" height="780" loading="lazy"><figcaption>На телефоне</figcaption></figure>
+        </div>
+      </section>
+      <!--/album:impuls-->
+      <!--album:auto-->
+      <section class="project-album" id="album-auto" aria-labelledby="album-auto-title" tabindex="-1">
+        <div class="album-heading"><h3 id="album-auto-title">MagramAutoRus</h3><a class="button button--outline" href="#work">К папкам</a></div>
+        <p class="album-summary">Сайт по русификации автомобилей с каталогом моделей, поиском по маркам и ценами.</p>
+        <div class="album-shots">
+          <figure><img src="assets/work/magram-autorus.webp" alt="Главный экран MagramAutoRus с фотографией автомобиля" width="1280" height="760" loading="lazy"><figcaption>Главная</figcaption></figure>
+          <figure><img src="assets/work/magram-overview.webp" alt="Логотипы автомобильных марок и обзор поиска в каталоге MagramAutoRus" width="1280" height="760" loading="lazy"><figcaption>Обзор каталога</figcaption></figure>
+          <figure><img src="assets/work/magram-advantages.webp" alt="Преимущества русификации на сайте MagramAutoRus" width="1280" height="760" loading="lazy"><figcaption>Преимущества</figcaption></figure>
+          <figure><img src="assets/work/magram-comfort.webp" alt="Раздел о мультимедиа и панели приборов с фотографией салона автомобиля" width="1280" height="760" loading="lazy"><figcaption>Салон и функции</figcaption></figure>
+          <figure><img src="assets/work/magram-contacts.webp" alt="Блок связи и подвал сайта MagramAutoRus" width="1280" height="760" loading="lazy"><figcaption>Контакты</figcaption></figure>
+          <figure><img src="assets/work/magram-mobile.webp" alt="Главная страница MagramAutoRus на телефоне" width="390" height="780" loading="lazy"><figcaption>На телефоне</figcaption></figure>
+        </div>
+      </section>
+      <!--/album:auto-->
+      <!--album:muharram-->
+      <section class="project-album" id="album-muharram" aria-labelledby="album-muharram-title" tabindex="-1">
+        <div class="album-heading"><h3 id="album-muharram-title">Muharram.islm</h3><a class="button button--outline" href="#work">К папкам</a></div>
+        <p class="album-summary">Библиотека материалов об исламе с арабской типографикой, поиском и избранным.</p>
+        <div class="album-shots">
+          <figure><img src="assets/work/muharram.webp" alt="Главный экран Muharram.islm с фотографией мечети" width="1280" height="760" loading="lazy"><figcaption>Главная</figcaption></figure>
+          <figure><img src="assets/work/muharram-home-sections.webp" alt="Блок салавата и подборка имён на главной странице Muharram.islm" width="1280" height="760" loading="lazy"><figcaption>Салават и имена</figcaption></figure>
+          <figure><img src="assets/work/muharram-places.webp" alt="Раздел о святынях с фотографиями Мекки, Медины и Иерусалима" width="1280" height="760" loading="lazy"><figcaption>Святыни</figcaption></figure>
+          <figure><img src="assets/work/muharram-stories.webp" alt="Раздел историй пророков с поиском и фильтрами Muharram.islm" width="1280" height="760" loading="lazy"><figcaption>Истории</figcaption></figure>
+          <figure><img src="assets/work/muharram-reading.webp" alt="Режим чтения на Muharram.islm: начало истории о пророке Мухаммаде и кнопки изменения размера текста" width="1280" height="760" loading="lazy"><figcaption>Чтение истории</figcaption></figure>
+          <figure><img src="assets/work/muharram-names.webp" alt="Обзор страницы 99 имён Аллаха с поиском и первыми карточками" width="1280" height="760" loading="lazy"><figcaption>99 имён</figcaption></figure>
+          <figure><img src="assets/work/muharram-adhkar.webp" alt="Начало раздела утренних и вечерних азкаров Muharram.islm" width="1280" height="760" loading="lazy"><figcaption>Азкары</figcaption></figure>
+          <figure><img src="assets/work/muharram-favorites.webp" alt="Страница избранного с двумя сохранёнными историями на Muharram.islm" width="1280" height="760" loading="lazy"><figcaption>Избранное</figcaption></figure>
+          <figure><img src="assets/work/muharram-sources.webp" alt="Начало страницы об источниках и методологии Muharram.islm" width="1280" height="760" loading="lazy"><figcaption>Источники</figcaption></figure>
+          <figure><img src="assets/work/muharram-about.webp" alt="Заключительный блок о проекте и подвал Muharram.islm" width="1280" height="760" loading="lazy"><figcaption>О проекте и подвал</figcaption></figure>
+          <figure><img src="assets/work/muharram-mobile.webp" alt="Главная страница Muharram.islm на телефоне" width="390" height="780" loading="lazy"><figcaption>На телефоне</figcaption></figure>
+        </div>
+      </section>
+      <!--/album:muharram-->
+    </section>
+    <!--/site:portfolio-->
+
+    <section class="services-section" id="services" aria-labelledby="services-title">
+      <div class="section wrap">
+        <div class="section-heading" data-reveal>
+          <div>
+            <p class="eyebrow section-kicker"><span>02</span> / Услуги</p>
+            <h2 id="services-title">От идеи до запуска<span>.</span></h2>
+          </div>
+          <!--site:services_intro--><p>Берём на себя дизайн и разработку. Подбираем структуру и функции под то, что посетитель должен сделать на сайте.</p><!--/site:services_intro-->
+        </div>
+        <div class="services-grid">
+          <article class="service" data-reveal>
+            <div class="service-top"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#icon-design"/></svg></span><span class="eyebrow">01</span></div>
+            <h3>Дизайн сайта</h3>
+            <p>Продумываем страницы и навигацию, подбираем цвета и типографику. Проектируем версии для телефона и компьютера.</p>
+          </article>
+          <article class="service" data-reveal>
+            <div class="service-top"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#icon-code"/></svg></span><span class="eyebrow">02</span></div>
+            <h3>Веб-разработка</h3>
+            <p>Собираем сайт, добавляем анимации, формы заявки, каталог, фильтры или поиск — в зависимости от задачи.</p>
+          </article>
+          <article class="service" data-reveal>
+            <div class="service-top"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#icon-launch"/></svg></span><span class="eyebrow">03</span></div>
+            <h3>Запуск сайта</h3>
+            <p>Проверяем сайт на разных экранах, настраиваем ссылки и формы, помогаем подключить домен и разместить сайт на хостинге.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="pricing" aria-labelledby="pricing-title">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow section-kicker"><span>03</span> / Стоимость</p>
+          <h2 id="pricing-title">Сколько стоит сайт<span>?</span></h2>
+        </div>
+        <p>Выберите подходящий формат. Здесь — стартовые ориентиры, а точную цену согласуем после обсуждения задачи.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card" data-reveal>
+          <p class="eyebrow price-kicker">01 / Старт</p>
+          <div class="price-heading">
+            <h3>Лендинг</h3>
+            <p class="price"><!--price:landing--><span>от</span> 10 000 ₽<!--/price:landing--></p>
+          </div>
+          <p class="price-intro">Одностраничный сайт для услуг, продукта или события.</p>
+          <a class="button button--outline" href="#contact">Обсудить лендинг <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+        </article>
+        <article class="price-card price-card--featured" data-reveal>
+          <p class="eyebrow price-kicker">02 / Бизнес <span class="price-badge"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg> Рекомендую</span></p>
+          <div class="price-heading">
+            <h3>Карпоративный и прочее</h3>
+            <p class="price"><!--price:business--><span>от</span> 25 000 ₽<!--/price:business--></p>
+          </div>
+          <p class="price-intro">Несколько страниц для услуг, команды, работ и контактов.</p>
+          <a class="button button--primary" href="#contact">Обсудить сайт <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+        </article>
+        <article class="price-card" data-reveal>
+          <p class="eyebrow price-kicker">03 / Контент</p>
+          <div class="price-heading">
+            <h3>Контентный сайт</h3>
+            <p class="price"><!--price:content-->По запросу<!--/price:content--></p>
+          </div>
+          <p class="price-intro">Сайт для статей, новостей или библиотеки материалов.</p>
+          <a class="button button--outline" href="#contact">Обсудить проект <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel" data-reveal>
+        <div class="contact-art" aria-hidden="true"></div>
+        <div class="contact-content">
+          <p class="eyebrow section-kicker"><span>04</span> / Связь</p>
+          <h2 id="contact-title">Обсудим <span class="contact-accent">ваш сайт?</span></h2>
+          <!--site:contact_description--><p>Расскажите, какой сайт нужен и что он должен делать. Предложим формат и сориентируем по стоимости.</p><!--/site:contact_description-->
+          <!--site:contact_links-->
+          <div class="contact-actions">
+            <a class="button button--primary" href="https://wa.me/79889277651" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> WhatsApp <svg class="icon button-arrow" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+            <a class="button button--outline" href="https://www.instagram.com/magram.ib?knvt=MWd2ZzZiaHd0b2V3Yg%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg> Instagram Direct <svg class="icon button-arrow" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+          </div>
+          <p class="contact-details"><span>+7 988 927-76-51</span><span>@magram.ib</span></p>
+          <!--/site:contact_links-->
+        </div>
+        <div class="contact-index" aria-hidden="true"><svg class="icon"><use href="#icon-spark"/></svg> LOOM / STUDIO</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <a class="brand" href="#top" aria-label="Loom — на главную">Loom</a>
+    <p>Дизайн и разработка сайтов</p>
+    <a class="footer-top" href="#top">Наверх <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+  </footer>
+
+  <dialog class="case-dialog" id="project-dialog" aria-labelledby="case-title">
+    <div class="case-bar">
+      <span><svg class="icon" aria-hidden="true"><use href="#icon-folder"/></svg> Скриншоты проекта</span>
+      <form method="dialog" class="case-controls">
+        <button class="case-close" type="submit" aria-label="Закрыть проект" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+      </form>
+    </div>
+    <div class="case-inner">
+      <div class="case-heading">
+        <h2 id="case-title"></h2>
+        <button class="button button--outline case-about" type="button" aria-expanded="false" aria-controls="case-description">О проекте</button>
+      </div>
+      <p class="case-description" id="case-description"></p>
+      <div class="case-gallery">
+        <figure class="case-figure">
+          <figcaption class="case-caption">
+            <span class="case-caption-title" aria-live="polite"></span>
+            <span class="case-navigation" role="group" aria-label="Листать скриншоты">
+              <button class="case-step case-previous" type="button" aria-label="Предыдущий снимок" aria-disabled="true"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"/></svg></button>
+              <span class="case-count"></span>
+              <button class="case-step case-next" type="button" aria-label="Следующий снимок"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"/></svg></button>
+            </span>
+          </figcaption>
+          <div class="case-display"><img class="case-preview" src="assets/work/chocodips.webp" width="1280" height="760" alt="" loading="lazy"></div>
+        </figure>
+        <div class="case-views" role="group" aria-label="Выбрать скриншот"></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

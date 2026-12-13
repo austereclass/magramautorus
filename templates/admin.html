@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1018">
+  {% set editor = tabs.get(view) %}
+  {% set heading = editor.title if editor else ('Задайте пароль' if view == 'setup' else 'Вход в админ-панель') %}
+  <title>{{ heading }} — Loom</title>
+  <link rel="icon" href="{{ url_for('public_asset', filename='loom-mark.svg', v='letter-l') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url_for('public_file', filename='styles.css') }}">
+</head>
+<body class="admin-page">
+  <div class="admin-shell{% if editor %} admin-shell--editor{% endif %}">
+    <header class="admin-nav">
+      <a class="brand" href="{{ url_for('home') }}" aria-label="Loom — на главную">Loom</a>
+      {% set anchor = editor.anchor if editor else 'top' %}
+      <a class="button button--outline" href="{{ url_for('home', _anchor=anchor) }}">На сайт</a>
+    </header>
+
+    {% if editor %}
+      <nav class="admin-tabs" aria-label="Настройки сайта">
+        {% for key, section in tabs.items() %}
+          <a href="{{ url_for('admin') if key == 'prices' else url_for('admin_section', section=key) }}"{% if key == view %} aria-current="page"{% endif %}>{{ section.label }}</a>
+        {% endfor %}
+      </nav>
+    {% endif %}
+
+    <main class="admin-card" aria-labelledby="admin-title">
+      <p class="eyebrow"><span aria-hidden="true">🚀</span> Loom / Управление</p>
+      <h1 id="admin-title">{{ heading }}</h1>
+
+      {% if error %}<p class="admin-message admin-message--error" role="alert">{{ error }}</p>{% endif %}
+      {% for message in get_flashed_messages() %}<p class="admin-message" role="status">{{ message }}</p>{% endfor %}
+
+      {% if view == 'prices' %}
+        <p class="admin-help" id="prices-help">Введите цену в рублях. Пустое поле покажет «По запросу».</p>
+        <form class="admin-form" method="post" action="{{ url_for('save_prices') }}" aria-describedby="prices-help">
+          <input type="hidden" name="csrf" value="{{ csrf }}">
+          <input type="hidden" name="revision" value="{{ revision }}">
+          {% for plan, label in plans.items() %}
+            <label class="admin-field" for="{{ plan }}">
+              {{ label }}
+              <input id="{{ plan }}" name="{{ plan }}" type="text" inputmode="numeric" maxlength="20" value="{{ values[plan] or '' }}" placeholder="По запросу"{% if plan == invalid %} aria-invalid="true"{% endif %}>
+            </label>
+          {% endfor %}
+          <button class="button button--primary" type="submit">Сохранить цены</button>
+        </form>
+      {% elif editor %}
+        {% set field_errors = errors | default({}) %}
+        <p class="admin-help" id="section-help">{{ editor.help }}</p>
+        <form class="admin-form" method="post" action="{{ url_for('save_section', section=view) }}" aria-describedby="section-help">
+          <input type="hidden" name="csrf" value="{{ csrf }}">
+          <input type="hidden" name="revision" value="{{ revision }}">
+          {% if view == 'portfolio' %}
+            <fieldset class="admin-projects"{% if field_errors.visible %} aria-describedby="portfolio-error"{% endif %}>
+              <legend>Показывать на сайте</legend>
+              {% if field_errors.visible %}<p class="admin-field-error" id="portfolio-error">{{ field_errors.visible }}</p>{% endif %}
+              {% for key, project in projects.items() %}
+                <label class="admin-project" for="show-{{ key }}">
+                  <img src="{{ url_for('public_asset', filename='work/' ~ project[1]) }}" alt="" width="80" height="48">
+                  <span>{{ project[0] }}</span>
+                  <input id="show-{{ key }}" type="checkbox" name="visible" value="{{ key }}"{% if key in values.visible %} checked{% endif %}>
+                </label>
+              {% endfor %}
+            </fieldset>
+          {% else %}
+            {% for name, field in editor.fields.items() %}
+              {% set field_error = field_errors.get(name) %}
+              <div class="admin-field">
+                <label for="{{ name }}">{{ field.label }}</label>
+                {% if field.rows %}
+                  <textarea id="{{ name }}" name="{{ name }}" rows="{{ field.rows }}" maxlength="{{ field.maxlength }}"{% if field.required %} required{% endif %}{% if field_error %} aria-invalid="true" aria-describedby="error-{{ name }}"{% endif %}>{{ values[name] }}</textarea>
+                {% else %}
+                  <input id="{{ name }}" name="{{ name }}" type="{{ field.input_type }}" maxlength="{{ field.maxlength }}" value="{{ values[name] }}"{% if field.placeholder %} placeholder="{{ field.placeholder }}"{% endif %}{% if field.required %} required{% endif %}{% if view == 'contacts' %} autocapitalize="none" spellcheck="false"{% endif %}{% if field_error %} aria-invalid="true" aria-describedby="error-{{ name }}"{% endif %}>
+                {% endif %}
+                {% if field_error %}<small class="admin-field-error" id="error-{{ name }}">{{ field_error }}</small>{% endif %}
+              </div>
+            {% endfor %}
+          {% endif %}
+          <button class="button button--primary" type="submit">Сохранить настройки</button>
+        </form>
+      {% elif view == 'setup' %}
+        <p class="admin-help" id="password-help">При первом входе придумайте пароль из 10 символов или больше.</p>
+        <form class="admin-form" method="post" action="{{ url_for('setup') }}">
+          <input type="hidden" name="csrf" value="{{ csrf }}">
+          <label class="admin-field" for="password">
+            Новый пароль
+            <input id="password" name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" aria-describedby="password-help" required>
+          </label>
+          <label class="admin-field" for="confirmation">
+            Повторите пароль
+            <input id="confirmation" name="confirmation" type="password" autocomplete="new-password" minlength="10" maxlength="128" required>
+          </label>
+          <button class="button button--primary" type="submit">Задать пароль и войти</button>
+        </form>
+      {% else %}
+        <p class="admin-help">Введите пароль, чтобы открыть настройки сайта.</p>
+        <form class="admin-form" method="post" action="{{ url_for('login') }}">
+          <input type="hidden" name="csrf" value="{{ csrf }}">
+          <label class="admin-field" for="password">
+            Пароль
+            <input id="password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+          </label>
+          <button class="button button--primary" type="submit">Войти</button>
+        </form>
+      {% endif %}
+    </main>
+
+    {% if editor %}
+      <form class="admin-logout" method="post" action="{{ url_for('logout') }}">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <button class="button button--outline" type="submit">Выйти</button>
+      </form>
+    {% endif %}
+  </div>
+</body>
+</html>
